@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+html, body, #root { min-height: 100%; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; font-family: 'DM Sans','Manrope',sans-serif; }
+button { -webkit-tap-highlight-color: transparent; }
+.tnum { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum' 1; }
+.MuiPaper-root { background-image: none !important; }
+.MuiTableContainer-root, .MuiBox-root[style*="overflow-x: auto"] { max-width: 100%; -webkit-overflow-scrolling: touch; }
+.MuiTable-root { min-width: 620px; }
+.MuiTableCell-root { white-space: nowrap; }
+.MuiTableCell-root:first-child { white-space: normal; }
+.MuiButton-root { max-width: 100%; font-weight: 700 !important; }
+.MuiChip-root { max-width: 100%; }
+.MuiTabs-root { max-width: 100%; }
+.MuiTabs-scroller { scrollbar-width: none; }
+.MuiDialog-paper { backdrop-filter: blur(24px); }
+.MuiTableContainer-root { background: transparent !important; }
+.MuiTableBody-root .MuiTableRow-root { background: rgba(255,255,255,.48); transition: background .15s ease; }
+.MuiTableBody-root .MuiTableRow-root:hover { background: rgba(98,88,217,.055); }
+.MuiTableBody-root .MuiTableRow-root td:first-child { border-radius: 9px 0 0 9px; }
+.MuiTableBody-root .MuiTableRow-root td:last-child { border-radius: 0 9px 9px 0; }
+.bq-page { animation: bq-enter .38s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes bq-enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.MuiOutlinedInput-root.Mui-focused { box-shadow: 0 0 0 4px rgba(98,88,217,.09); }
+.MuiTabs-indicator { height: 2.5px !important; border-radius: 4px; }
+button:focus-visible, a:focus-visible, .MuiButtonBase-root:focus-visible { outline: 2px solid #6258D9; outline-offset: 3px; }
+@media (max-width: 1199px) { .MuiTabs-root { max-width: 100%; } .MuiTab-root { margin-right: 16px !important; } }
+@media (max-width: 899px) { #root { overflow-x: clip; } .MuiTable-root { min-width: 560px; } .MuiTableCell-root { padding: 10px 11px !important; } .MuiDialog-paper { margin: 12px !important; width: calc(100% - 24px) !important; } .MuiTabs-scroller { overflow-x: auto !important; } .MuiTabs-flexContainer { width: max-content; } }
+@media (max-width: 599px) { .MuiButton-root { min-height: 40px; } .MuiButton-sizeSmall { min-height: 36px; } .MuiTable-root { min-width: 520px; } .MuiTableCell-root { font-size: 12px !important; } .MuiFormControl-root { max-width: 100%; } .MuiDialogTitle-root { padding: 18px 18px 12px !important; } .MuiDialogContent-root { padding: 12px 18px 20px !important; } .MuiDialogActions-root { padding: 12px 18px 18px !important; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+@media print { body { background: #fff !important; } .no-print, aside, header, .MuiDrawer-root, .MuiBackdrop-root { display: none !important; } main { margin: 0 !important; } .print-area { border: none !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; max-width: 100% !important; } .print-area .MuiTableCell-root { padding: 8px 4px !important; } @page { margin: 14mm; } }
